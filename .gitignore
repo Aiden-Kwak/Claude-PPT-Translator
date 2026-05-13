@@ -3,4 +3,4 @@ __pycache__/
 *.pyc
 input/
 output/
-.claude/
+.claude/settings.local.json
